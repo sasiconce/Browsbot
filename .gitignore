@@ -1,0 +1,23 @@
+# Secrets - never commit these
+.env
+.env.*
+*.backup
+# Python / build
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+release/
+msix_build/
+*.msix
+# Browsbot output and local data
+logs/
+screenshots/
+crawl_output/
+batch_output/
+results/
+map.txt
+output.json
+search_results.json
+backup_*/
