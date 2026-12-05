@@ -1,0 +1,22 @@
+# Browsbot - Python 3.13 (64-bit, Windows)
+requests
+beautifulsoup4
+lxml
+markdownify
+playwright
+ddgs
+langchain-core
+langchain-groq
+langchain-google-genai
+pydantic
+fastapi
+uvicorn
+streamlit
+pandas
+python-dotenv
+mcp<2
+keyring
+pystray
+pillow
+# Build only
+pyinstaller
